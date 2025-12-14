@@ -6,7 +6,7 @@
 # Fithub : Website_Clone
 
 
-Fithub is an American digital fitness content publisher founded by personal trainers Kelli and Daniel Segars.
+Fithub is an indian-American digital fitness content publisher founded by personal trainers Sumit kumar Bisht and Daniel Segars.
 
 Fithub Blender provides free full length workout videos, workout routines, healthy recipes and more.
 
@@ -14,7 +14,7 @@ Speaking of the technical aspects, the site is fairly static with very few featu
 
 Website implements the functioning of an E-commerce Website that performs various functions like sign up, sign in, log out, Product , billing, Products Details, and much more.
 
-Designed the clone with the static page with fuctional features within the stipulated time. Used and applied Reactjs, CSS and JavaScript as well as Chakra-Ui the clone. Worked with a 5-member research team for accomplishing the same. 
+Designed the clone with the static page with fuctional features within the stipulated time. Used and applied Reactjs, CSS and JavaScript as well as Chakra-Ui the clone. Made by Varad Krishna Parashar
 ## Tech Stack
 
 - REACT.js
@@ -46,9 +46,6 @@ Designed the clone with the static page with fuctional features within the stipu
 
 
 
-## Demo
-
-- Live Demo : https://fithub-snikhil2001.vercel.app/
 
 
 
@@ -135,9 +132,7 @@ npm test -- --watchAll=false
 
 
 ## 🔗 Contact Me
-
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://satyam0337.github.io/)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satyam-kumar-526004237/)
+[https://github.com/varadkrishna]
 
 
 
@@ -153,13 +148,9 @@ If you have a suggestion that would make this better, Please fork the repo and c
 
 Don't forget to give the project a star! Thanks again!
 
-## Authors
+## Author
 
-- [@Nilam Anil Khose](https://www.github.com/nilamkhose2001)
-- [@Bishal Sharma](https://www.github.com/bishal00sharma)
-- [@Satyam Kumar](https://www.github.com/satyam0337)
-- [@Aman Deep Kujur](https://github.com/amandk5)
-- [@Nikhil Sahni](https://github.com/snikhil2001)
+Varad Krishna Parashar [https://github.com/varadkrishna]
 
 
 
