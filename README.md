@@ -29,6 +29,18 @@ Designed the clone with the static page with fuctional features within the stipu
 - Login/Log out
 - Add to Cart
 
+## Theme & Changelog
+
+- Theme updated: **Violet** primary palette (`brand.500 = #7c3aed`) applied across the UI using Chakra UI tokens.
+- Replaced scattered hard-coded hex colors with Chakra tokens and CSS custom properties to centralize styling.
+- Small layout and accessibility fixes (added missing `alt` attributes, lint cleanups).
+
+## Notes
+
+- Dev-server note: `react-scripts start` may hang on some Windows setups (especially when the project is inside OneDrive). If you experience this, use the production `build` + `http-server` or move the repo to a non-OneDrive path.
+- The app compiles with ESLint warnings; they are non-blocking but should be addressed in follow-up work.
+
+
 
 
 
@@ -93,13 +105,30 @@ Clone the project
 Go to the project directory
 
 ```bash
-  npm i
+npm install
 ```
 
-Run project
+Run (development)
 
 ```bash
- npm start
+npm start
+# If port 3000 is in use or the dev server hangs, try an alternate port:
+# On PowerShell (temporary):
+$env:PORT=3001; npm start
+```
+
+If the dev server doesn't start reliably (known on some Windows/OneDrive setups), serve the production build instead:
+
+```bash
+npm run build
+npx http-server build -p 57555
+# or: npm install -g serve && serve -s build
+```
+
+Run tests
+
+```bash
+npm test -- --watchAll=false
 ```
 
 

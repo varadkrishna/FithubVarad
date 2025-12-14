@@ -243,7 +243,7 @@ export const Filter = () => {
                 <Box height="230px">
                   <Image
                     src={el.image}
-                    borderBottom="1px solid #F0F4F6"
+                    borderBottom="1px solid var(--chakra-colors-gray-100)"
                   ></Image>
                   <Text ml={2} mt={2} fontSize="13px">
                     {el.title}
@@ -251,7 +251,7 @@ export const Filter = () => {
                   <Text ml={2} mr={2} fontSize="11px">
                     {el.subtitle}
                   </Text>
-                  <Text ml={2} fontSize="11px" color="#4296CB">
+                  <Text ml={2} fontSize="11px" color="brand.500">
                     {el.primaryvalue}
                   </Text>
                 </Box>

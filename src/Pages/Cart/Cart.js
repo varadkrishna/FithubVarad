@@ -104,7 +104,7 @@ export const Cart = () => {
                               </HStack>
                               {el.product.title !== undefined ? (
                                 <Stack p="2">
-                                  <Text fontSize={"12px"} color={"#7b7f92"}>
+                                  <Text fontSize={"12px"} color={"gray.600"}>
                                     {el.product.title.toUpperCase() ||
                                       el.product.desc}
                                   </Text>
@@ -165,7 +165,7 @@ export const Cart = () => {
                                 </Stack>
                               ) : (
                                 <Stack pl={"2"}>
-                                  <Text fontSize={"12px"} color={"#7b7f92"}>
+                                  <Text fontSize={"12px"} color={"gray.600"}>
                                     GIFT CARD
                                   </Text>
                                   <Text
@@ -282,7 +282,7 @@ export const Cart = () => {
                   <Button
                     paddingX={{ base: "1.5rem", sm: "3.8rem" }}
                     paddingY={{ base: "1rem", sm: "2rem" }}
-                    bgColor="#4296cb"
+                    bgColor="brand.500"
                     letterSpacing={{ base: "0.5px", md: "1px" }}
                     fontSize={{ base: "0.8rem", md: "1rem" }}
                     fontWeight="600"
@@ -300,7 +300,7 @@ export const Cart = () => {
           ) : (
             <Box
               p="3em"
-              bgColor={"#e6f0f8"}
+              bgColor={"var(--chakra-colors-gray-50)"}
               w={{ base: "80%", md: "50%" }}
               marginX="2em"
               marginY={"7em"}

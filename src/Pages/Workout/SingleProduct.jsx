@@ -26,16 +26,16 @@ export const SingleProduct=()=>{
         return <Text>Loading......</Text>
       }
     return <>
-         <Container borderBottom='1px solid #F0F4F6'  pl="5%" maxW='100%'>
+         <Container borderBottom='1px solid var(--chakra-colors-gray-100)'  pl="5%" maxW='100%'>
             <Image src={data.image} w='80%' m='auto' ></Image>
             
             </Container>
-            <Container mt={6} borderBottom='1px solid #F0F4F6'  pl="5%" maxW='100%'>
+            <Container mt={6} borderBottom='1px solid var(--chakra-colors-gray-100)'  pl="5%" maxW='100%'>
                 <Text fontSize='25px' fontWeight='600'>{data.title}</Text>
                 <Text fontSize='20px' fontWeight='450'>    {data.subtitle}</Text>
-                <Text color="#2EB0C7">{data.primaryvalue}</Text>
+                <Text color="brand.400">{data.primaryvalue}</Text>
                 </Container>
-                <Container mt={6} borderBottom='1px solid #F0F4F6'  pl="5%" maxW='100%'>
+                <Container mt={6} borderBottom='1px solid var(--chakra-colors-gray-100)'  pl="5%" maxW='100%'>
 
                 <Text>Equipments   :{data.equipment}</Text>
                 <Text>Training Type:{data.trainingtype}</Text>

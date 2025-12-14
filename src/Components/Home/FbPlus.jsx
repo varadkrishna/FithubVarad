@@ -6,12 +6,12 @@ const FbPlus = () => {
     <Box
       mt="10px"
       w="100%"
-      background={"linear-gradient(130deg,#ece6f8 0%,#f9e7f6 100%)"}
+      background={"linear-gradient(130deg, var(--chakra-colors-brand-50) 0%, var(--chakra-colors-brand-100) 100%)"}
       h="500px"
       pt="50px"
     >
       <Box w={{ lg: "30%", md: "50%", sm: "50%", base: "50%" }} m="auto">
-        <Heading fontFamily="sans-serif" color={"#212432"} textAlign={"center"}>
+        <Heading fontFamily="sans-serif" color={"gray.800"} textAlign={"center"}>
           Introducing
         </Heading>
         <Heading
@@ -21,7 +21,7 @@ const FbPlus = () => {
           textAlign={"center"}
         >
           FB{" "}
-          <Text color={"#4296Cb"} display={"inline"}>
+          <Text color="brand.500" display={"inline"}>
             PLUS
           </Text>{" "}
           Passes
@@ -29,7 +29,7 @@ const FbPlus = () => {
         <Text
           textAlign={"center"}
           fontSize={"16px"}
-          color={"#4E5262"}
+          color={"gray.600"}
           mt="10px"
         >
           Passes give you full access to everything FB Plus has to offer,
@@ -41,7 +41,7 @@ const FbPlus = () => {
           w="150px"
           h="50px"
           m="auto"
-          background={"#212432"}
+          background={"gray.800"}
           color={"white"}
           mt="20px"
         >

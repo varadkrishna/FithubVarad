@@ -108,7 +108,7 @@ console.log(cart)
                             <Box className="bill_maindiv" w={"100%"} mt={"4%"}>
                                 <Box
                                     h="65px"
-                                    bg="#fafcfd"
+                                    bg="var(--chakra-colors-gray-50)"
                                     w="100%"
                                     p={4}
                                     color="black"
@@ -120,7 +120,7 @@ console.log(cart)
                                         fontFamily="Maison Neue - 600"
                                         fontSize="19px"
                                         lineHeight="23px"
-                                        color="#212432"
+                                        color="gray.800"
                                         as="b"
                                         m="auto"
 
@@ -132,10 +132,10 @@ console.log(cart)
 
                                 <Container maxW="container.sm" bg="white" h={"fit-content"} color="white" mb={"10"}>
                                     <FormControl>
-                                        <FormHelperText textAlign={"left"} mb="2" mt="4" fontSize={"1xl"} color="#7b7f92">City</FormHelperText>
+                                        <FormHelperText textAlign={"left"} mb="2" mt="4" fontSize={"1xl"} color="gray.600">City</FormHelperText>
                                         <Input type="email" placeholder="City Name" color="black" />
 
-                                        <FormHelperText textAlign={"left"} mb="2" mt="4" fontSize={"1xl"} color="#7b7f92">
+                                        <FormHelperText textAlign={"left"} mb="2" mt="4" fontSize={"1xl"} color="gray.600">
                                             State / Province / Region
                                         </FormHelperText>
 
@@ -148,7 +148,7 @@ console.log(cart)
                                             <option>Nigeria</option>
                                         </Select>
 
-                                        <FormHelperText textAlign={"left"} mb="2" mt="4" fontSize={"1xl"} color="#7b7f92">Postal Code</FormHelperText>
+                                        <FormHelperText textAlign={"left"} mb="2" mt="4" fontSize={"1xl"} color="gray.600">Postal Code</FormHelperText>
 
                                         <Input
                                             type="email"
@@ -156,7 +156,7 @@ console.log(cart)
                                             color="black"
                                         />
 
-                                        <FormHelperText textAlign={"left"} mb="2" mt="4" fontSize={"1xl"} color="#7b7f92">Country</FormHelperText>
+                                        <FormHelperText textAlign={"left"} mb="2" mt="4" fontSize={"1xl"} color="gray.600">Country</FormHelperText>
 
                                         <Select placeholder="India" color="black">
                                             <option>United Arab Emirates</option>
@@ -179,7 +179,7 @@ console.log(cart)
                                             <WrapItem>
 
 
-                                                <Button _hover={{bg:"linear(to right,rgb(48,179,205), rgb(63,154,203))"}} bg="#4296cb" height="55px" mt={2} px={"10"} onClick={() => show(2)}>
+                                                <Button _hover={{bg:"linear-gradient(to right, var(--chakra-colors-brand-400), var(--chakra-colors-brand-500))"}} bg="brand.500" height="55px" mt={2} px={"10"} onClick={() => show(2)}>
                                                     PROCEED TO PAYMENT
                                                 </Button>
 
@@ -195,7 +195,7 @@ console.log(cart)
 
                                 <div className='paymentbox' id={toggleSelect} onClick={haddleChange}>
                         
-                                    <button className="paymentButton" id='border'><BsCreditCard2Back size={35} color='#B5B5B' style={{ marginLeft: "10px" }} /> Card</button>
+                                    <button className="paymentButton" id='border'><BsCreditCard2Back size={35} color={'var(--chakra-colors-gray-400)'} style={{ marginLeft: "10px" }} /> Card</button>
 
                                 </div>
 
@@ -208,14 +208,14 @@ console.log(cart)
 
 
                                         <div className="boxxx">
-                                            <p className="paymentButton"><BsCreditCard2Back size={35} color='#B5B5B' style={{ marginLeft: "10px" }} /> Pay with card</p>
+                                            <p className="paymentButton"><BsCreditCard2Back size={35} color={'var(--chakra-colors-gray-400)'} style={{ marginLeft: "10px" }} /> Pay with card</p>
                                             <div style={{ display: "flex", marginRight: "110px" }}>
-                                                <img src='https://cdn.worldvectorlogo.com/logos/visa.svg' width={40} height={40} />
-                                                <img src='https://cdn.worldvectorlogo.com/logos/mastercard-2.svg' width={40} height={40} />
-                                                <img src='https://cdn.worldvectorlogo.com/logos/union-pay.svg' width={40} height={40} />
-                                                <img src='https://cdn.worldvectorlogo.com/logos/amek.svg' width={40} height={40} />
-                                                <img src='https://cdn.worldvectorlogo.com/logos/jcb-emblem-logo.svg' width={40} height={40} />
-                                                <img src='https://cdn.worldvectorlogo.com/logos/discover-4.svg' width={40} height={40} />
+                                                <img src='https://cdn.worldvectorlogo.com/logos/visa.svg' width={40} height={40} alt='Visa' />
+                                                <img src='https://cdn.worldvectorlogo.com/logos/mastercard-2.svg' width={40} height={40} alt='Mastercard' />
+                                                <img src='https://cdn.worldvectorlogo.com/logos/union-pay.svg' width={40} height={40} alt='UnionPay' />
+                                                <img src='https://cdn.worldvectorlogo.com/logos/amek.svg' width={40} height={40} alt='Amex' />
+                                                <img src='https://cdn.worldvectorlogo.com/logos/jcb-emblem-logo.svg' width={40} height={40} alt='JCB' />
+                                                <img src='https://cdn.worldvectorlogo.com/logos/discover-4.svg' width={40} height={40} alt='Discover' />
 
                                             </div>
                                         </div>
@@ -265,10 +265,10 @@ console.log(cart)
 
                             </div>
                         }
-                        <Grid justifyContent={'center'} >  <Text w={"100%"} bg={"#e3ebee"} textAlign={"left"} p={"5"} mt={"6"}>
+                        <Grid justifyContent={'center'} >  <Text w={"100%"} bg={"var(--chakra-colors-gray-50)"} textAlign={"left"} p={"5"} mt={"6"}>
                             By purchasing an eGift Card, you agree to Fitness Blender’s <Button colorScheme={'linkedin'} fontWeight={"thin"} variant={"link"}>Gift Card Terms and Conditions</Button>, including no refunds.
                         </Text>
-                            <Text w={"100%"} bg={"#e3ebee"} textAlign={"left"} p={"5"} mt={"6"} >
+                            <Text w={"100%"} bg={"var(--chakra-colors-gray-50)"} textAlign={"left"} p={"5"} mt={"6"} >
                                 By purchasing an FB Plus Pass, you agree to Fitness Blender’s <Button colorScheme={'linkedin'} fontWeight={"thin"} variant={"link"}>FB Plus Pass Terms and Conditions</Button>, including no refunds.
                             </Text>
                         </Grid>

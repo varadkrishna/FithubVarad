@@ -11,7 +11,7 @@ const Features = () => {
       mt="20px"
       columns={{ lg: 2, md: 2, sm: 1, base: 1 }}
     >
-      <Box pt="40px" background={"#F0F4F6"}>
+      <Box pt="40px" background={"gray.100"}>
         <Heading fontFamily={"sans-serif"} textAlign={"center"}>
           Workout Videos
         </Heading>
@@ -21,7 +21,7 @@ const Features = () => {
             on the road.
           </Text>
         </Box>
-        <Box textAlign={"center"} color={"#4296CB"} pb="30px" w="30%" m="auto">
+        <Box textAlign={"center"} color="brand.500" pb="30px" w="30%" m="auto">
           <Link m="auto" to="">
             Find a Workout
           </Link>
@@ -31,7 +31,7 @@ const Features = () => {
           src="https://cloudfront.fitnessblender.com/assets/img/homepage/workouts-720.webp"
         />
       </Box>
-      <Box pt="40px" background={"#F9FCFD"}>
+      <Box pt="40px" background={"gray.50"}>
         <Heading fontFamily={"sans-serif"} textAlign={"center"}>
           Programs
         </Heading>
@@ -41,7 +41,7 @@ const Features = () => {
             on the road.
           </Text>
         </Box>
-        <Box textAlign={"center"} color={"#4296CB"} pb="30px" w="30%" m="auto">
+        <Box textAlign={"center"} color="brand.500" pb="30px" w="30%" m="auto">
           <Link m="auto" to="">
             Browse All Programs
           </Link>
@@ -51,7 +51,7 @@ const Features = () => {
           src="https://cloudfront.fitnessblender.com/assets/img/homepage/programs-720.webp"
         />
       </Box>
-      <Box pt="40px" background={"#000000"}>
+      <Box pt="40px" background={"gray.900"}>
         <Heading color={"white"} fontFamily={"sans-serif"} textAlign={"center"}>
           Wellness Articles
         </Heading>
@@ -61,7 +61,7 @@ const Features = () => {
             on the road.
           </Text>
         </Box>
-        <Box textAlign={"center"} color={"#4296CB"} pb="30px" w="30%" m="auto">
+        <Box textAlign={"center"} color="brand.500" pb="30px" w="30%" m="auto">
           <Link m="auto" to="">
             Learn From Experts
           </Link>
@@ -71,7 +71,7 @@ const Features = () => {
           src="https://cloudfront.fitnessblender.com/assets/img/homepage/articles-720.webp"
         />
       </Box>
-      <Box pt="40px" background={"#D8D9DA"}>
+      <Box pt="40px" background={"gray.200"}>
         <Heading fontFamily={"sans-serif"} textAlign={"center"}>
           Healthy Recipes
         </Heading>
@@ -81,7 +81,7 @@ const Features = () => {
             on the road.
           </Text>
         </Box>
-        <Box textAlign={"center"} color={"#4296CB"} pb="30px" w="30%" m="auto">
+        <Box textAlign={"center"} color="brand.500" pb="30px" w="30%" m="auto">
           <Link m="auto" to="">
             Find a Recipe
           </Link>

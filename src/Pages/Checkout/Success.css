@@ -1,7 +1,7 @@
 
   .container
   {
-      background-color: #f0f4f6;
+      background-color: var(--chakra-colors-gray-100);
   }
   .loading,.container{
      
@@ -31,7 +31,7 @@
   }
   .btn
   {
-      background-color: #4296cb;
+      background-color: var(--chakra-colors-brand-500);
       color: white;
       border: 0px ;
       padding: 20px 30px;

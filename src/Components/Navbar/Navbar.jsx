@@ -1,11 +1,8 @@
-import { Box, Container, Flex, Image,Menu,
+import { Box, Container, Flex, Image, Menu,
   MenuButton,
   MenuList,
   MenuItem,
-  MenuItemOption,
-  MenuGroup,
-  MenuOptionGroup,
-  MenuDivider,IconButton} from "@chakra-ui/react";
+  IconButton } from "@chakra-ui/react";
 import {HamburgerIcon,AddIcon,ExternalLinkIcon,RepeatIcon,EditIcon,ChevronDownIcon} from "@chakra-ui/icons";
 import logo from "../../Media/Fithub.png";
 import workoutVideo from "../../Media/workout-video.png"
@@ -29,37 +26,31 @@ export const Navbar = () => {
     console.log(myDecodedToken)
     const handlehover1=()=>{
         setProgram(false)
-        if(workout==false)
-        {
-            setWorkout(true)
-        }
-        else{
-            setWorkout(false)
-        }
+        if(workout===false) {
+      setWorkout(true)
+    } else {
+      setWorkout(false)
+    }
 
     }
 
     const handlehover2=()=>{
         setWorkout(false)
-        if(program==false)
-        {
-            setProgram(true)
-        }
-        else{
-            setProgram(false)
-        }
+        if(program===false) {
+      setProgram(true)
+    } else {
+      setProgram(false)
+    }
     }
     const stikc={
-        position: '-webkit-sticky',
         position: 'sticky',
         top: '0',
         zIndex:100,
-        
       }
 
   return (
     <>
-      <Container style={stikc} maxW="100%" bg="" p={0} className={styles.filterCont} borderBottom='1px solid #F0F4F6' >
+      <Container style={stikc} maxW="100%" bg="" p={0} className={styles.filterCont} borderBottom='1px solid var(--chakra-colors-gray-100)' >
         <Container maxW="100%" bg="white" m={0} className={styles.filterCont} display={['none','none','block','block']}>
           <Flex
             justifyContent="space-around"
@@ -73,10 +64,10 @@ export const Navbar = () => {
               </Box>
             </Link>
             <Box className={styles.box} h="80px" onMouseEnter={handlehover1} >
-              WORKOUTS <AiOutlineCaretDown style={{ color: "#2EB0C7" }} />
+              WORKOUTS <AiOutlineCaretDown style={{ color: "var(--chakra-colors-brand-400)" }} />
             </Box>
             <Box className={styles.box} h="80px" onMouseEnter={handlehover2} >
-              PROGRAMS <AiOutlineCaretDown style={{ color: "#2EB0C7" }} />
+              PROGRAMS <AiOutlineCaretDown style={{ color: "var(--chakra-colors-brand-400)" }} />
             </Box>
             <Box>HEALTHY LIVING</Box>
             <Box>COMMUNITY</Box>
@@ -85,7 +76,7 @@ export const Navbar = () => {
             <Box>MEMBERSHIP</Box>
             <Box>
               <Link to='/signup'>
-                <span style={{ color: "#2EB0C7" }}>Hi! Sign In</span>
+                <span style={{ color: "var(--chakra-colors-brand-400)" }}>Hi! Sign In</span>
                 <br />
                 MY FITNESS
               </Link>
@@ -109,7 +100,7 @@ export const Navbar = () => {
       
        p={4}
           maxW="100%"
-          bg="#212432"
+          bg="gray.800"
           className={styles.filterCont}
           color="white"
            onMouseLeave={handlehover1}
@@ -131,7 +122,7 @@ export const Navbar = () => {
        program && <Container
        p={4}
           maxW="100%"
-          bg="#212432"
+          bg="gray.800"
           className={styles.filterCont}
           color="white"
           onMouseLeave={handlehover2}
@@ -174,9 +165,9 @@ export const Navbar = () => {
   <MenuButton
     as={IconButton}
     aria-label='Options'
-    icon={<HamburgerIcon  color='#2EB0C7' />}
+    icon={<HamburgerIcon  color={'var(--chakra-colors-brand-400)'} />}
     variant='outline'
-    border='2px solid #2EB0C7'
+    border={'2px solid var(--chakra-colors-brand-400)'}
   />
   <MenuList>
     <MenuItem  >

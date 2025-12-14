@@ -4,7 +4,7 @@ import { Box, Button, Flex, Heading, Image, Text } from "@chakra-ui/react";
 const FeelFree = () => {
   return (
     <Flex
-      background={"linear-gradient(to bottom right,#3d97ce 0%,#12debb 100%)"}
+      background={"linear-gradient(to bottom right, var(--chakra-colors-brand-400) 0%, var(--chakra-colors-brand-500) 100%)"}
       w="100%"
       // h="500px"
       justify={"center"}
@@ -46,9 +46,9 @@ const FeelFree = () => {
           h="60px"
           fontSize={"14px"}
           mt="10px"
-          background={"#212432"}
+          background={"gray.800"}
           color={"white"}
-          _hover={{ background: "#212432", color: "white" }}
+          _hover={{ background: "gray.800", color: "white" }}
         >
           Join Now
         </Button>

@@ -48,7 +48,7 @@ export default function WorkoutProgramsPage() {
         <FilterAndSearch />
 
         {/* content  */}
-        <Box bg="#F0F4F6">
+        <Box bg="gray.100">
           {/* result and sort */}
           {workoutProgramData.length !== 0 && (
             <ResultAndSortOptions

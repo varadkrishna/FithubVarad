@@ -36,7 +36,7 @@ export default function SingleProgram() {
           <Box w={isSmallerThan820 ? "100%" : "70%"}>
             <Image src={program.image} alt="img" width="100%" />
           </Box>
-          <Box w={isSmallerThan820 ? "100%" : "30%"} bg="#222533" color="white" py="5">
+          <Box w={isSmallerThan820 ? "100%" : "30%"} bg="gray.800" color="white" py="5">
             <Flex
               flexWrap="wrap"
               justifyContent="center"
@@ -95,7 +95,7 @@ export default function SingleProgram() {
                 <Text>As Low As</Text>
                 <Text>{program.price}</Text>
                 <br />
-                <Button bg="#4296CB" color="white" onClick={()=>dispatch(addCart(program._id))}>
+                <Button bg="brand.500" color="white" onClick={()=>dispatch(addCart(program._id))}>
                   <span style={{ width: "25px", height: "30px" }}>
                     <BiShoppingBag size="100%" />
                   </span>

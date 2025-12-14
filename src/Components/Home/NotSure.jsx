@@ -22,7 +22,7 @@ const NotSure = () => {
   }, []);
 
   return (
-    <Box w="100%" h="auto" background={"#F0F4F6"} py={20}>
+    <Box w="100%" h="auto" background={"gray.100"} py={20}>
       <Box w="90%" m="auto">
         <Heading pb="20px" fontFamily={"sans-serif"} fontSize={"35px"}>
           Not sure where to start?

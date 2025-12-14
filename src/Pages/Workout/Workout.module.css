@@ -3,6 +3,6 @@
     font-family: "Maison Neue", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
     font-size: 30px;
     line-height: 48px;
-    color: #212432;
+    color: var(--chakra-colors-gray-800);
     margin-left: 6%;
 }

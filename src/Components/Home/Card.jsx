@@ -9,12 +9,12 @@ const Card = (props) => {
       <Box
         w={{ lg: "100%", md: "100%" }}
         bg="white"
-        border="3px solid #F0F4F6"
-        _hover={{ border: "3px solid #4296CB" }}
+        border="3px solid" borderColor="gray.100"
+        _hover={{ border: "3px solid", borderColor: "brand.500" }}
       >
         <Image src={image} width="100%" maxH="168px" />
         <Box margin="auto" w="90%" pt="5" pb="8">
-          <Text color="#4A9ACD" mb="1" fontSize="11px">
+          <Text color="brand.500" mb="1" fontSize="11px">
             {title}
           </Text>
           <Text fontWeight="bold" fontSize="15px">
@@ -27,7 +27,7 @@ const Card = (props) => {
             <Text fontWeight="semibold">{price}</Text>
           </Box>
           {/* <Box>
-          <Button bg="#4296CB" color="white" height="100%">
+          <Button bg="brand.500" color="white" height="100%">
           <span style={{ width: "25px", height: "30px" }}>
           <BiShoppingBag size="100%" />
             </span>

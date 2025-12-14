@@ -4,7 +4,7 @@ import logo from "../../Images/Fithub.png";
 
 const Footer = () => {
   return (
-    <Box py={10} background={"#212432"} w="100%" h="auto">
+    <Box py={10} background={"gray.800"} w="100%" h="auto">
       <Flex
         justify={"space-between"}
         w="90%"

@@ -39,7 +39,7 @@ export default function PilotProgramsPage() {
         </Box>
 
         {/* content  */}
-        <Box bg="#F0F4F6">
+        <Box bg="gray.100">
           {/* result and sort */}
           {pilotProgramData.length !== 0 && (
             <ResultAndSortOptions

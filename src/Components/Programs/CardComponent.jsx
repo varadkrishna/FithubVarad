@@ -39,13 +39,13 @@ export default function CardComponent({
     <Box
       w={!isSmallerThan380 ? "300px" : "100%"}
       bg="white"
-      border="3px solid #F0F4F6"
-      _hover={{ border: "3px solid #4296CB" }}
+      border="3px solid" borderColor="gray.100"
+      _hover={{ border: "3px solid", borderColor: "brand.500" }}
     >
       <Link to={`/workoutprogram/${id}`}>
         <Image src={image} width="100%" maxH="168px" />
         <Box margin="auto" w="90%" pt="5" pb="8" minHeight="150px">
-          <Text color="#4A9ACD" mb="1" fontSize="11px">
+          <Text color="brand.400" mb="1" fontSize="11px">
             {week} - {time}
           </Text>
           <Text fontWeight="bold" fontSize="15px">
@@ -61,7 +61,7 @@ export default function CardComponent({
         </Box>
         <Box>
           <Button
-            bg="#4296CB"
+            bg="brand.500"
             color="white"
             height="100%"
             onClick={() => isClicked(programObj)}

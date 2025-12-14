@@ -45,8 +45,8 @@ export default function AddToBagModal({
             />
             <Box px="5" pt="2">
               <Text p="0" m="0" fontSize="25px" fontWeight="semibold">
-                FB <span style={{ color: "#4296CB" }}>Plus</span>{" "}
-                <Button size="xs" color="white" bg="#3CDBB8">
+                FB <span style={{ color: "var(--chakra-colors-brand-500)" }}>Plus</span>{" "}
+                <Button size="xs" color="white" bg="brand.300">
                   PASS
                 </Button>
               </Text>
@@ -57,7 +57,7 @@ export default function AddToBagModal({
                 <Text> All the additional content and features of FB Plus</Text>
               </Box>
               <Button
-                bg="#4296CB"
+                bg="brand.500"
                 color="white"
                 w="100%"
                 size="sm"

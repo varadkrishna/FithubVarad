@@ -10,7 +10,7 @@ export default function ApexChart() {
       legend: {
         show: false
       },
-      colors: ["#6F8FAF", "#FF5733", "#6495ED"]
+      colors: ["#7c3aed", "#FF5733", "#c4b5fd"]
     },
     height:"330"
   });
